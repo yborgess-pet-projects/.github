@@ -1,7 +1,6 @@
-# Yeray’s Pet Projects
+# Hi there 👋
 
-A home for hands-on projects built to explore ideas, try new technologies, and turn useful little concepts into working software.
- 👋
+A home for hands-on projects built to explore ideas, try new technologies, and turn useful little concepts into working software. 
 
 <!--
 
